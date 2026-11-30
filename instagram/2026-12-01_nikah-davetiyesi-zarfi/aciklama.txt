@@ -1,0 +1,15 @@
+Nikâhınız için zarif bir davet: altın mühür, beyaz güller ve tek dokunuşla açılan bir zarf 🤍
+
+Ivory Arch Nikah — fildişi kâğıt, altın yıldız desenli bordür, kemerli fotoğraf kartı. Mühre dokunun; mühür ve gül dalı düşer, kapak açılır, fotoğrafınızla davetiyeniz yükselir.
+
+Nikâh töreni, düğün yemeği ya da küçük bir aile davetiyle… Hepsine uyar.
+
+✉️ Zarf açılışı · ⏳ geri sayım · 📍 harita · ✅ LCV
+✏️ İsim, tarih ve fotoğrafları kendiniz düzenlersiniz
+
+Kendi isimlerinizle ücretsiz deneyin: bkestudio.com/tr
+
+#nikahdavetiyesi #dijitaldavetiye #düğündavetiyesi #dininikah #nikah #davetiye #gelin #düğünhazırlığı #bkestudio
+
+---
+(Not — yayınlanmaz) Video müziksiz kurgulandı: diskte lisanslı gerçek kayıt yok (sitenin müzikleri sentez). Müziği Muzaffer seçer (K76 kamu malı/CC0/Pixabay); seçilince `py -X utf8 tools/promo_tr/reels_v4.py <kök> --only nikah --yeniden --muzik <mp3>` ile eklenir. Kayıt: kare kare v4 (karekare.cjs --senaryo reels --lang tr), kare kapısı GEÇTİ (377 kare, 12,6 sn); ilk karede zarf, kanca 0–2 sn, ardından tasarım adı (üst üste binme yok).

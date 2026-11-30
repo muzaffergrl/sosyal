@@ -12,4 +12,4 @@ Kendi isimlerinizle ücretsiz deneyin: bkestudio.com/tr
 #nikahdavetiyesi #dijitaldavetiye #düğündavetiyesi #dininikah #nikah #davetiye #gelin #düğünhazırlığı #bkestudio
 
 ---
-(Not — yayınlanmaz) Video müziksiz kurgulandı: diskte lisanslı gerçek kayıt yok (sitenin müzikleri sentez). Müziği Muzaffer seçer (K76 kamu malı/CC0/Pixabay); seçilince `py -X utf8 tools/promo_tr/reels_v4.py <kök> --only nikah --yeniden --muzik <mp3>` ile eklenir. Kayıt: kare kare v4 (karekare.cjs --senaryo reels --lang tr), kare kapısı GEÇTİ (377 kare, 12,6 sn); ilk karede zarf, kanca 0–2 sn, ardından tasarım adı (üst üste binme yok).
+(Not — yayınlanmaz) Müzik (Muzaffer seçti, 01.12.2026): Debussy, Clair de Lune (1905 piyano kaydı) — https://commons.wikimedia.org/wiki/File:Clair_de_Lune_by_Claude_Debussy_(1905,_piano_solo).opus — Public domain, atıf gerekmez; indirme 2026-12-01; tools/pinterest/pin_muzik.py ile 0 sn'den, -16 LUFS.

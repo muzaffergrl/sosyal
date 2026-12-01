@@ -1,0 +1,22 @@
+Kına davetiyeniz bohçadan çıksın 💚
+Zümrüt Bohça | Dijital kına davetiyesi
+
+Misafiriniz sırma madalyona dokunur; fiyonk çözülür, zümrüt kadife bohçanın dört kanadı açılır ve fotoğraflı davetiyeniz yükselir.
+
+✔ Telefondan kendiniz düzenleyin, tasarımcı beklemeyin
+✔ Online LCV: kim geliyor tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/zumrut-bohca
+
+Kına gecesi mi, söz mü? Yorumlara yazın 👇 Kınası yaklaşan arkadaşınızı etiketleyin 💍
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#kınadavetiyesi #kınagecesi #dijitaldavetiye #onlinedavetiye #kına #bohça #davetiye #gelinadayı #düğünhazırlığı #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr (sanal saat, 891 kare) → tools/promo_tr/reels_v4.py --only bohca; 11,8 sn, 355 kare, kare kapısı GEÇTİ (video.mp4 müziksiz; video_muzikli.mp4 aynı görüntü, -c:v copy, `kare_kapisi.py say` 355 kare / %91 farklı, son 1,1 sn kapanış kartı).
+Müzik (01.12.2026 akşam görevi; Muzaffer'in 97/98 için seçtiği parça): Debussy, Clair de Lune (1905 piyano kaydı) — https://commons.wikimedia.org/wiki/File:Clair_de_Lune_by_Claude_Debussy_(1905,_piano_solo).opus — Public domain, atıf gerekmez; dosya 2026-12-01'de indirilen kopya (SHA-1 ca5280c24dcddcb9efbb14dcd40c21f9e5e0e9fd); tools/pinterest/pin_muzik.py ile 0 sn'den, -16 LUFS.
+Metricool: 5.12.2026 15:00 IG/FB/TikTok Reels.

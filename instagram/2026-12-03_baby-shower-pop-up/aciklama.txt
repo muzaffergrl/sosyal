@@ -1,0 +1,20 @@
+Baby shower davetiyeniz pop-up kart gibi açılsın 🎈
+Cloud Balloon Pop-Up | Dijital baby shower davetiyesi
+
+Misafiriniz karta dokunur; kâğıt çıkartma düşer, kart açılır, kâğıt bulutlar ve sıcak hava balonu ayağa kalkar, fotoğraflı davetiyeniz yükselir.
+
+✔ Telefondan kendiniz düzenleyin, tasarımcı beklemeyin
+✔ Online LCV: kim geliyor tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/cloud-balloon-popup
+
+Baby shower mı, cinsiyet partisi mi? Yorumlara yazın 👇 Bebek bekleyen arkadaşınızı etiketleyin 🍼
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#babyshower #babyshowerdavetiyesi #dijitaldavetiye #onlinedavetiye #bebekpartisi #hamilelik #anneadayı #davetiye #babyshowerpartisi #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr (sanal saat, 897 kare) → tools/promo_tr/reels_v4.py --only balon; 11,73 sn, 352 kare, kare kapısı GEÇTİ. Müziksiz: gerçek kayıt müzik (K76) Muzaffer'in seçimiyle akşam eklenir (tools/pinterest/pin_muzik.py). Yayın: önce Muzaffer'e örnek gösterilir.

@@ -17,4 +17,6 @@ Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
 #babyshower #babyshowerdavetiyesi #dijitaldavetiye #onlinedavetiye #bebekpartisi #hamilelik #anneadayı #davetiye #babyshowerpartisi #bkestudio
 
 ---
-(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr (sanal saat, 897 kare) → tools/promo_tr/reels_v4.py --only balon; 11,73 sn, 352 kare, kare kapısı GEÇTİ. Müziksiz: gerçek kayıt müzik (K76) Muzaffer'in seçimiyle akşam eklenir (tools/pinterest/pin_muzik.py). Yayın: önce Muzaffer'e örnek gösterilir.
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr (sanal saat) → tools/promo_tr/reels_v4.py --only balon; 11,73 sn, 352 kare, kare kapısı GEÇTİ (müzikli dosyada yeniden: 323/352 farklı, tek durgunluk son 0,7 sn kapanış kartı).
+Müzik (02.12 akşam görevi ekledi; Muzaffer'in 01.12'de "hareketli zarf" için seçtiği kayıt yeniden kullanıldı, 7.12'ye kadar değiştirebilir): "USAF Band Strauss Waltz Medley", The US Air Force Strings — https://commons.wikimedia.org/wiki/File:USAF_Band_Strauss_Waltz_Medley.ogg — Public domain (ABD federal hükümeti eseri), atıf gerekmez. Yerel kopya F:\BKE STUDİO\sosyaleels_motion-zarfudio\kaynak\strauss_waltz_medley_usaf.ogg (indirme 2026-12-01; SHA-1 1f03cc8a6ee0761b307c96a98e5d9c2e30cc6bdc — 01.12 notundaki a31cd428… ile tutmuyor, büyük olasılıkla Commons'un dönüştürülmüş kopyası; kaynak sayfa aynı). Özgün kayıtta 111,23 sn'den 11,73 sn; pin_muzik.py (-16 LUFS, görüntü kopyalandı). Çıktı: video_muzikli.mp4.
+Metricool: 7.12.2026 15:00 IG + FB + TikTok Reels.

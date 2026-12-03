@@ -1,0 +1,21 @@
+Sünnet davetiyeniz şehzade çadırı gibi açılsın 👑
+Şehzade Çadırı | Dijital sünnet davetiyesi
+
+Misafiriniz çadıra dokunur; İznik çini madalyon düşer, püsküllü kordon çözülür, saks mavisi kadife perdeler kıvrılarak açılır, fotoğraflı davetiyeniz yükselir.
+
+✔ Telefondan kendiniz düzenleyin, tasarımcı beklemeyin
+✔ Online LCV: kim geliyor, kaç çocuk geliyor tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/sehzade-cadiri
+
+Sünnet düğünü bahçede mi, salonda mı? Yorumlara yazın 👇 Şehzadesi olan arkadaşınızı etiketleyin 💙
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#sünnet #sünnetdüğünü #sünnetdavetiyesi #dijitaldavetiye #onlinedavetiye #şehzade #sünnetorganizasyonu #davetiye #iznikçini #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 885 kare) → tools/promo_tr/reels_v4.py --only cadir; 11,33 sn, 340 kare, kare kapısı GEÇTİ (tek kopya 0, sıçrama 0). İlk karede kapalı çadır, kanca 0–2 sn "Sünnet davetiyeniz şehzade çadırı gibi açılsın".
+Müziksiz (K76: gerçek kayıt; parçayı Muzaffer seçer). Akşam görevi müzik ve Metricool tarihini ekler.

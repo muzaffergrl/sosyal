@@ -18,4 +18,6 @@ Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
 
 ---
 (Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 885 kare) → tools/promo_tr/reels_v4.py --only cadir; 11,33 sn, 340 kare, kare kapısı GEÇTİ (tek kopya 0, sıçrama 0). İlk karede kapalı çadır, kanca 0–2 sn "Sünnet davetiyeniz şehzade çadırı gibi açılsın".
-Müziksiz (K76: gerçek kayıt; parçayı Muzaffer seçer). Akşam görevi müzik ve Metricool tarihini ekler.
+Müzik (03.12 akşam görevi ekledi; Muzaffer 8.12'ye kadar değiştirebilir): "La Danza" (Rossini), Strolling Strings — United States Air Force Band — https://commons.wikimedia.org/wiki/File:La_Danza_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3 — Public domain (ABD federal hükümeti eseri), atıf gerekmez. Yerel kopya F:\BKE STUDİO\sosyaleels_motion-zarfudio\kaynak\la_danza_usaf.mp3 (lisans notu: reels_motion/01-zarf/docs/music_license.md). 40,29 sn'den 11,33 sn; pin_muzik.py (-16 LUFS, görüntü kopyalandı). Çıktı: video_muzikli.mp4; kare_kapisi say: 340 kare, 312 farklı, tek durgunluk son 0,7 sn kapanış.
+Metricool: 8.12.2026 10:00 IG+FB+TikTok Reels, kapak = 0,3 sn kanca karesi.
+Not: videodaki isim "Ezel", canlı demoda "Emir" (açıklamada örnek içerik notu var).

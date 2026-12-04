@@ -1,0 +1,23 @@
+Doğum günü davetiyeniz plak gibi çalsın 🎶
+Kiraz Plak | Dijital doğum günü davetiyesi (30, 40, 50 ya da her yaş)
+
+Misafiriniz plak kılıfına dokunur; kâğıt bant düşer, plak kılıftan kayarak çıkıp döner, pikap kolu iğnesini indirir, plağın etiketinde yaşınız ve adınız yazar, fotoğraflı davetiyeniz yükselir.
+
+✔ Telefondan kendiniz düzenleyin: isim, yaş, tarih, fotoğraf
+✔ Online LCV: kim geliyor, kaç kişi, şarkı isteği tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/cherry-vinyl
+
+Kaçıncı yaş gününüzü kutluyorsunuz? Yorumlara yazın 👇 Bu yıl dönüm noktası yaşı olan arkadaşınızı etiketleyin 🎂
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#doğumgünü #doğumgünüdavetiyesi #40yaş #dijitaldavetiye #onlinedavetiye #retroparti #plak #davetiye #doğumgünüpartisi #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 929 kare; kayıt F:\BKE STUDİO\video_kayit\105) → tools/promo_tr/reels_v4.py --only plak; 12,00 sn, 360 kare, kare kapısı GEÇTİ. İlk karede kapalı plak kılıfı, kanca 0–2 sn "Doğum günü davetiyeniz plak gibi çalsın". Video ana sayfaya geçişte biter (açılışın kendisi ~10 sn).
+Müzik: YOK (müziksiz; gerçek kayıt parçayı Muzaffer seçer, K76).
+Not: videodaki isim "Lale" (her videoda yeni isim), canlı demoda "Leyla"; açıklamada örnek içerik notu var.
+Sosyal kuralı: 105 son 21 günde paylaşılmadı (yeni tasarım).

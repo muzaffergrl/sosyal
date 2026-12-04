@@ -5,16 +5,16 @@ F = 'C:/Windows/Fonts/'
 def f(n, s): return ImageFont.truetype(F + n, s)
 W, H = 1080, 1350
 CREAM = (250, 245, 236); INK = (60, 30, 35); GOLD = (176, 138, 74)
-picks = [('01_crimson-rose-atelier', 'Crimson Rose Atelier', 'Romantik · kırmızı güller, mum ışığı'),
-         ('70_kina-tasi', 'Kına Taşı', 'Kına gecesi · çiçek gibi açılan mühür'),
-         ('72_yuzuk-kutusu', 'Yüzük Kutusu', 'Söz & nişan · kadife kutu açılır'),
-         ('38_dusty-blue-champagne', 'Dusty Blue & Champagne', 'Klasik · toz mavi, şampanya'),
-         ('48_cherry-blossom-spring', 'Cherry Blossom', 'Bahar düğünü · kiraz çiçekleri'),
-         ('40_art-deco-black-tie', 'Art Deco Black Tie', 'Akşam & gece · siyah altın')]
+picks = [('62_velvet-curtain', 'Velvet Curtain', 'Tiyatro perdesi açılır · kadife ve altın'),
+         ('57_snowglobe-soiree', 'Snowglobe Soirée', 'Kış düğünü · kar küresi'),
+         ('08_art-nouveau-lily', 'Art Nouveau Lily', 'Vitray zambaklar · zarif ve sanatsal'),
+         ('67_starfall-hexafold', 'Starfall', 'Yıldızlı gece · kayan yıldız'),
+         ('06_sky-lantern-festival', 'Sky Lantern', 'Gün batımı · dilek fenerleri'),
+         ('61_passport-voyage', 'Passport Voyage', 'Seyahat temalı · pasaport ve bilet')]
 def ctext(d, y, t, font, fill):
     w = d.textlength(t, font=font); d.text(((W - w) / 2, y), t, font=font, fill=fill)
 # 1 kapak
-bg = Image.open(f'{SRC}/01_crimson-rose-atelier.jpg').convert('RGB').resize((W, H)).filter(ImageFilter.GaussianBlur(18))
+bg = Image.open(f'{SRC}/62_velvet-curtain.jpg').convert('RGB').resize((W, H)).filter(ImageFilter.GaussianBlur(18))
 bg = ImageEnhance.Brightness(bg).enhance(0.45)
 d = ImageDraw.Draw(bg)
 ctext(d, 430, 'Hangi davetiye', f('georgiai.ttf', 92), CREAM)

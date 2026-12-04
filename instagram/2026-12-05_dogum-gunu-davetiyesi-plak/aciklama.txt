@@ -18,6 +18,6 @@ Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
 
 ---
 (Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 929 kare; kayıt F:\BKE STUDİO\video_kayit\105) → tools/promo_tr/reels_v4.py --only plak; 12,00 sn, 360 kare, kare kapısı GEÇTİ. İlk karede kapalı plak kılıfı, kanca 0–2 sn "Doğum günü davetiyeniz plak gibi çalsın". Video ana sayfaya geçişte biter (açılışın kendisi ~10 sn).
-Müzik: YOK (müziksiz; gerçek kayıt parçayı Muzaffer seçer, K76).
+Müzik (04.12 akşam görevi ekledi; Muzaffer 9.12 sabahına kadar değiştirebilir): "Small Note Boogaloo" — Airmen of Note, United States Air Force Band (beste/düzenleme MSgt Ben Patterson, ABD federal eseri) — https://commons.wikimedia.org/wiki/File:Small_Note_Boogaloo_-_Airmen_of_Note_-_United_States_Air_Force_Band.mp3 — Public domain, atıf gerekmez (kaynak music.af.mil Public-Domain-Music). SHA-1 ce2b9cc4e2f00be1ee0314534fa889d9a590c730. Yerel kopya reels_motion/01-zarf/audio/kaynak/small_note_boogaloo_usaf.mp3. 5,13 sn'den 12 sn; pin_muzik.py (-16 LUFS). Çıktı video_muzikli.mp4; kare_kapisi say exit 0: 360 kare, 323 farklı, tek durgunluk son 1 sn kapanış kartı.
 Not: videodaki isim "Lale" (her videoda yeni isim), canlı demoda "Leyla"; açıklamada örnek içerik notu var.
 Sosyal kuralı: 105 son 21 günde paylaşılmadı (yeni tasarım).

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paylaşım Galerisi</title>
+<style>
+  :root { --bg:#f6f2ec; --card:#fff; --ink:#2b2724; --muted:#857d74; --reel:#8a2c3b; --img:#4f6b5a; --tt:#1f1f1f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { padding:28px 16px 8px; max-width:1400px; margin:auto; }
+  h1 { font-family:Georgia,serif; font-weight:500; margin:0 0 6px; font-size:28px; }
+  header p { margin:0; color:var(--muted); font-size:14px; }
+  .stats { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .stat { background:var(--card); border-radius:10px; padding:8px 14px; font-size:14px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .stat b { font-size:18px; margin-right:4px; }
+  h2 { max-width:1400px; margin:26px auto 10px; padding:0 16px; font-family:Georgia,serif; font-weight:500; font-size:20px; }
+  .grid { max-width:1400px; margin:auto; padding:0 16px 20px; display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); }
+  .card { background:var(--card); border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.07); display:flex; flex-direction:column; }
+  .media { background:#000; display:flex; align-items:center; justify-content:center; }
+  .media img, .media video { width:100%; display:block; }
+  .card.reel .media video { aspect-ratio:9/16; object-fit:cover; }
+  .card.img .media img { aspect-ratio:1/1; object-fit:cover; cursor:zoom-in; }
+  .info { padding:10px 12px 12px; }
+  .date { font-size:13px; color:var(--muted); }
+  .title { font-weight:600; font-size:15px; margin:3px 0 6px; }
+  .tag { display:inline-block; font-size:11px; padding:2px 8px; border-radius:20px; color:#fff; margin-right:4px; }
+  .tag.r { background:var(--reel); } .tag.i { background:var(--img); } .tag.t { background:var(--tt); } .tag.n { background:#c79a3a; }
+  .lb { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; z-index:9; cursor:zoom-out; }
+  .lb img { max-width:92vw; max-height:92vh; border-radius:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Paylaşım Galerisi — 20 Kas – 3 Ara</h1>
+  <p>Metricool takvimindeki sırayla. Görsele tıklayınca büyür, videolar sayfada oynar. Platform: Instagram + Facebook + TikTok.</p>
+  <div class="stats">
+    <div class="stat"><b>5</b> Reels</div>
+    <div class="stat"><b>9</b> Codex görseli</div>
+    <div class="stat"><b>14</b> planlı paylaşım (günde 1)</div>
+    <div class="stat"><b>+9</b> yalnız TikTok videosu</div>
+  </div>
+</header>
+
+<h2>Takvim</h2>
+<div class="grid" id="grid"></div>
+
+<div class="lb" id="lb" onclick="this.style.display='none'"><img id="lbimg" alt=""></div>
+
+<script>
+const R='2026-11-20_kina-nisan-reels/', G1='2026-11-20_gorsel-paylasim/', G2='2026-11-20_gorsel-paylasim-2/';
+const items=[
+ {d:'20 Kas Per · 20:00', t:'Kına gecesi', k:'reel', v:R+'kina.mp4', p:R+'kapak_kina.jpg'},
+ {d:'21 Kas Cum · 20:00', t:'Kâğıt mı, dijital mi?', k:'img', s:G1+'02_kagit-mi-dijital-mi.jpg'},
+ {d:'22 Kas Cmt · 20:00', t:'Nişan', k:'reel', v:R+'nisan.mp4', p:R+'kapak_nisan.jpg'},
+ {d:'23 Kas Paz · 13:00', t:'Davetiye, konum ve LCV tek linkte', k:'img', s:G1+'03_tek-link.jpg'},
+ {d:'24 Kas Pzt · 13:00', t:'Yeni model (yeni6)', k:'reel', v:R+'yeni6.mp4', p:R+'kapak_yeni6.jpg'},
+ {d:'25 Kas Sal · 13:00', t:'Bu kış nişanlandınız mı?', k:'img', s:G1+'04_bu-kis-nisanlandiniz-mi.jpg'},
+ {d:'26 Kas Çar · 13:00', t:'Davetiyen böyle açılsa?', k:'img', s:G1+'01_davetiyen-boyle-acilsa.jpg'},
+ {d:'27 Kas Per · 13:00', t:'Yılbaşı partin için dijital davetiye', k:'img', s:G2+'06_yilbasi-partisi.jpg'},
+ {d:'28 Kas Cum · 20:00', t:'Misafirin linke dokununca', k:'reel', yeni:1, v:'2026-11-20_misafir-linke-dokununca/video.mp4', p:'2026-11-20_misafir-linke-dokununca/kapak.jpg'},
+ {d:'29 Kas Cmt · 20:00', t:'Misafirin linke dokununca…', k:'img', s:G2+'05_linke-dokununca.jpg'},
+ {d:'30 Kas Paz · 20:00', t:'Davetiyeni 3 dakikada kendin düzenle', k:'reel', yeni:1, v:'2026-11-20_davetiyeni-kendin-duzenle/video.mp4', p:'2026-11-20_davetiyeni-kendin-duzenle/kapak.jpg'},
+ {d:'1 Ara Pzt · 13:00', t:'Kına geceniz için dijital davetiye', k:'img', s:G2+'08_kina-gecesi.jpg'},
+ {d:'2 Ara Sal · 13:00', t:'Kim geliyor? Tek listede gör', k:'img', s:G2+'07_kim-geliyor.jpg'},
+ {d:'3 Ara Çar · 13:00', t:'Tarihi şimdiden ayırın', k:'img', s:G2+'09_tarihi-ayirin.jpg'},
+];
+const g=document.getElementById('grid');
+for(const it of items){
+  const c=document.createElement('div'); c.className='card '+it.k;
+  const m=it.k==='reel'
+    ? `<video src="${it.v}" poster="${it.p}" controls preload="none" playsinline></video>`
+    : `<img src="${it.s}" alt="" loading="lazy">`;
+  const tag=it.k==='reel'?'<span class="tag r">Reels</span>':'<span class="tag i">Görsel</span>';
+  c.innerHTML=`<div class="media">${m}</div><div class="info"><div class="date">${it.d}</div><div class="title">${it.t}</div>${tag}${it.yeni?'<span class="tag n">Detaylı v2</span>':''}</div>`;
+  if(it.k==='img') c.querySelector('img').onclick=()=>{lbimg.src=it.s; lb.style.display='flex';};
+  g.appendChild(c);
+}
+</script>
+</body>
+</html>

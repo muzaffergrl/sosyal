@@ -1,0 +1,118 @@
+crimson-rose-atelier: var
+nocturne-lake-estate: var
+kintsugi-washi: var
+maison-patisserie: var
+azulejo-mosaic: var
+sky-lantern-festival: var
+music-box-ballerina: ok
+art-nouveau-lily: ok
+ivory-pearl-atelier: ok
+swan-chantilly-lace: ok
+bordeaux-silk-bow: ok
+navy-ivory-crest: ok
+painted-lily-pond: ok
+blue-toile-pavilion: ok
+sage-hydrangea: ok
+lily-of-the-valley: ok
+ivory-magnolia: ok
+carrara-marble: ok
+apricot-ranunculus: ok
+sweet-pea-lilac: ok
+buttercup-daisy: ok
+silver-camellia: ok
+pink-anemone: ok
+seafoam-orchid: ok
+copper-dahlia: ok
+velvet-pumpkin: ok
+candlelit-raven: ok
+luna-moth: ok
+black-lace-masquerade: ok
+hellebore-apothecary: ok
+amaryllis-doors: ok
+snowberry-frost: ok
+midnight-champagne: ok
+clementine-spice: ok
+blush-garden-rose: ok
+olive-ivory: ok
+mediterranean-lemon: ok
+dusty-blue-champagne: ok
+vintage-airmail-love-letter: ok
+art-deco-black-tie: ok
+burgundy-velvet-autumn: ok
+winter-evergreen: ok
+lavender-provence: ok
+tuscan-vineyard: ok
+boho-pampas-terracotta: ok
+tropical-destination: ok
+ivory-lace-pearls: ok
+cherry-blossom-spring: ok
+sunflower-rustic-barn: ok
+emerald-gold-estate: ok
+wildflower-meadow-vellum: ok
+midnight-garden: ok
+coastal-seaside: ok
+gilded-cork: var
+sapphire-sparkler: ok
+mirrorball-rose: var
+snowglobe-soiree: ok
+evergreen-ribbon: ok
+monochrome-letterpress: ok
+garden-rose-dial: ok
+passport-voyage: ok
+velvet-curtain: ok
+pearl-petal-fold: ok
+blush-peony-gatefold: ok
+forget-me-not-letter: ok
+onyx-frost-fold: ok
+starfall-hexafold: ok
+garnet-gilt-cord: ok
+sirma-kemer: ok
+kina-tasi: var
+al-duvak: ok
+yuzuk-kutusu: ok
+kirmizi-kurdele: ok
+pudra-origami: ok
+birlesti 01_crimson-rose-atelier ic
+birlesti 02_nocturne-lake-estate iki
+birlesti 03_kintsugi-washi zarf
+birlesti 04_maison-patisserie ic
+birlesti 05_azulejo-mosaic iki
+birlesti 06_sky-lantern-festival zarf
+birlesti 07_music-box-ballerina ic
+birlesti 08_art-nouveau-lily iki
+birlesti 09_ivory-pearl-atelier zarf
+birlesti 10_swan-chantilly-lace ic
+birlesti 11_bordeaux-silk-bow iki
+birlesti 12_navy-ivory-crest zarf
+birlesti 13_painted-lily-pond ic
+birlesti 14_blue-toile-pavilion iki
+birlesti 15_sage-hydrangea zarf
+birlesti 16_lily-of-the-valley ic
+birlesti 17_ivory-magnolia iki
+birlesti 18_carrara-marble zarf
+birlesti 19_apricot-ranunculus ic
+birlesti 20_sweet-pea-lilac iki
+birlesti 21_buttercup-daisy zarf
+birlesti 22_silver-camellia ic
+birlesti 23_pink-anemone iki
+birlesti 24_seafoam-orchid zarf
+birlesti 25_copper-dahlia ic
+birlesti 26_velvet-pumpkin iki
+birlesti 27_candlelit-raven zarf
+birlesti 28_luna-moth ic
+birlesti 29_black-lace-masquerade iki
+birlesti 30_hellebore-apothecary zarf
+birlesti 31_amaryllis-doors ic
+Traceback (most recent call last):
+  File "C:\Users\muzaf\Documents\GitHub\davetiye-maker\tools\promo_tr\tasarim_sahne.py", line 146, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\muzaf\Documents\GitHub\davetiye-maker\tools\promo_tr\tasarim_sahne.py", line 118, in main
+    im = yerlestir(Image.open(SAHNE / f'{did}.png').convert('RGB'), shots)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\muzaf\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\PIL\Image.py", line 1069, in convert
+    self.load()
+    ~~~~~~~~~^^
+  File "C:\Users\muzaf\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\PIL\ImageFile.py", line 409, in load
+    raise OSError(msg)
+OSError: image file is truncated (0 bytes not processed)

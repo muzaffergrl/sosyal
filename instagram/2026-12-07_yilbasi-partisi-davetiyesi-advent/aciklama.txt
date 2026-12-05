@@ -1,0 +1,23 @@
+Yılbaşı partisi davetiyeniz advent takvimi gibi açılsın 🎄
+Advent Köyü | Dijital yılbaşı partisi davetiyesi (ev partisi, şirket yılsonu yemeği, arkadaş buluşması)
+
+Misafiriniz takvimin küçük kapısına dokunur; partinizin tarihi yazan kapı delikli kenarından yırtılıp düşer, arkasındaki bölmede sıcak bir mum ışığı yanar, portakal dilimleri ve bakır yıldızlar saçılır, fotoğraflı davetiyeniz takvimden yükselir.
+
+✔ Telefondan kendiniz düzenleyin: isimler, tarih, saat, yer, fotoğraf
+✔ Online LCV: kim geliyor, kaç kişi, yemek tercihi tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/advent-village
+
+Bu yıl yılbaşını evde mi kutluyorsunuz, dışarıda mı? Yorumlara yazın 👇 Partiyi birlikte düzenlediğiniz arkadaşınızı etiketleyin ✨
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#yılbaşı #yılbaşıpartisi #yılbaşıdavetiyesi #dijitaldavetiye #onlinedavetiye #adventtakvimi #şirketyemeği #davetiye #yeniyıl #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 837 kare, kare kapısı GEÇTİ) → tools/promo_tr/reels_v4.py --only advent; 8,93 sn, 268 kare, harita kapısı GEÇTİ (tek kopya 0, sıçrama 0). İlk saniyede kanca "Yılbaşı partisi davetiyeniz advent takvimi gibi açılsın", sonra kapalı advent kutusu; kapanış kartı "İsimleri, tarihi, fotoğrafı kendiniz yazın".
+Müzik: YOK (müziksiz). Parçayı Muzaffer seçer (K76: yalnız CC0 / kamu malı / Pixabay lisanslı gerçek kayıt; sentez yok).
+Not: videodaki isimler "Leyla & Taner" (tools/promo_tr/kullanilan_isimler.json), canlı TR demoda "Lal & Toprak".
+Sosyal kuralı: 107 son 21 günde paylaşılmadı (yeni tasarım). 06.12'de baby shower klasörü var; bu video için tarih 07.12 önerisi (akşam görevi karar verir).

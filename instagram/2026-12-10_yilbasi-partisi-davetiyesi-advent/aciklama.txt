@@ -18,6 +18,6 @@ Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
 
 ---
 (Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 837 kare, kare kapısı GEÇTİ) → tools/promo_tr/reels_v4.py --only advent; 8,93 sn, 268 kare, harita kapısı GEÇTİ (tek kopya 0, sıçrama 0). İlk saniyede kanca "Yılbaşı partisi davetiyeniz advent takvimi gibi açılsın", sonra kapalı advent kutusu; kapanış kartı "İsimleri, tarihi, fotoğrafı kendiniz yazın".
-Müzik: YOK (müziksiz). Parçayı Muzaffer seçer (K76: yalnız CC0 / kamu malı / Pixabay lisanslı gerçek kayıt; sentez yok).
+Müzik (05.12 akşam görevi): video_muzikli.mp4 — "Jingle Bells" (2020), Starlifter and Roots in Blue, United States Air Force Band of Mid-America (James Pierpont; düzenleme SSgt Tim Davis, SrA David Duneman). Wikimedia Commons: Public domain, atıf gerekmez (ABD hükümeti eseri; music.af.mil Public-Domain-Music). SHA-1 e9a594e0556c2ae66b48207f7c43da0ba08aaeae. 9,91 sn'den, pin_muzik.py (-16 LUFS). Kaynak kopya: reels_motion/01-zarf/audio/kaynak/jingle_bells_usaf_midamerica.mp3. Muzaffer beğenmezse değiştirilir.
 Not: videodaki isimler "Leyla & Taner" (tools/promo_tr/kullanilan_isimler.json), canlı TR demoda "Lal & Toprak".
-Sosyal kuralı: 107 son 21 günde paylaşılmadı (yeni tasarım). 06.12'de baby shower klasörü var; bu video için tarih 07.12 önerisi (akşam görevi karar verir).
+Sosyal kuralı: 107 son 21 günde paylaşılmadı (yeni tasarım). 06.12'de baby shower klasörü var; akşam görevi 10.12 10:00'a koydu (6–9.12 reels günleri dolu).

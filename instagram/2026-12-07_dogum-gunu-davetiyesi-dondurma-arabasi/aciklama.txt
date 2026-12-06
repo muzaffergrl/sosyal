@@ -18,6 +18,6 @@ Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
 
 ---
 (Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 693 kare, kare kapısı GEÇTİ) → tools/promo_tr/reels_v4.py --only dondurma --yeniden; 7,33 sn, 220 kare, harita kapısı GEÇTİ. İlk saniyede kanca "Doğum günü davetiyeniz dondurma arabası gibi açılsın", kapalı araba → külah mandalı → kapak kalkar → tezgâh, isim ve yaş; kapanış kartı "İsmi, yaşı, tarihi, fotoğrafı kendiniz yazın".
-Müziksiz (parçayı Muzaffer seçer; sentez müzik yok).
+Müzik (06.12 akşam): La Danza — USAF Band Strolling Strings (Rossini, kamu malı, atıfsız; reels_motion/01-zarf/docs/music_license.md) → video_muzikli.mp4 (paylaşılan dosya).
 Not: videodaki isim "Ayşe" (tools/promo_tr/kullanilan_isimler.json), canlı TR demoda "Elif".
-PAYLAŞIM DURDURULMUŞ, BEKLİYOR: Muzaffer'in 05.12 kuralı — 10.12 sonrasına paylaşım planlanmaz; 10.12'ye kadar yer varsa akşam görevi karar verir, klasör tarihi yalnız sıra içindir. 109 Dondurma Arabası 06.12'de yayına girdi (son 21 günde paylaşılmadı).
+PAYLAŞIM (06.12 akşam): Metricool 7.12 15:00 IG+FB+TikTok (Cloud Balloon reels'inin yerine, Muzaffer 05.12 "aynı ürünü paylaşma"); YouTube Short 8.12 20:30. 10.12 kuralının içinde.

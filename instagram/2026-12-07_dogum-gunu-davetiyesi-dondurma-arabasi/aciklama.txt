@@ -1,0 +1,23 @@
+Doğum günü davetiyeniz dondurma arabası gibi açılsın 🍦
+Dondurma Arabası | Dijital çocuk doğum günü davetiyesi (bahçe partisi, yaz doğum günü, dondurma partisi)
+
+Misafiriniz "Tezgâhı aç" düğmesine dokunur; servis kapağındaki küçük külah mandalı döner, kapak pirinç menteşelerinden yukarı kalkar ve görüntü açık tezgâha geçer: külah çerçevede çocuğunuzun fotoğrafı, adı, yaşı ve partinin tarihi dondurmaların arasında bekler.
+
+✔ Telefondan kendiniz düzenleyin: isim, yaş, tarih, saat, yer, fotoğraf
+✔ Online LCV: kim geliyor, kaç kişi, en sevilen dondurma, alerjiler tek listede
+✔ WhatsApp ya da QR kodla tek linkte paylaşın
+✔ Tek ödeme: 1.499 ₺
+
+Canlı demoyu telefonunuzda deneyin 👉 bkestudio.com/tr/designs/ice-cream-truck
+
+Sizin çocuğunuzun en sevdiği dondurma hangisi? Yorumlara yazın 👇 Doğum günü hazırlayan bir arkadaşınızı etiketleyin ✨
+
+Videodaki isimler ve fotoğraflar örnek tanıtım içeriğidir.
+
+#doğumgünü #doğumgünüdavetiyesi #çocukdoğumgünü #dijitaldavetiye #onlinedavetiye #dondurmapartisi #yazpartisi #davetiye #doğumgünüpartisi #bkestudio
+
+---
+(Not — yayınlanmaz) Video: tools/acilis/karekare.cjs --senaryo reels --lang tr --base http://localhost:3458 (sanal saat, 693 kare, kare kapısı GEÇTİ) → tools/promo_tr/reels_v4.py --only dondurma --yeniden; 7,33 sn, 220 kare, harita kapısı GEÇTİ. İlk saniyede kanca "Doğum günü davetiyeniz dondurma arabası gibi açılsın", kapalı araba → külah mandalı → kapak kalkar → tezgâh, isim ve yaş; kapanış kartı "İsmi, yaşı, tarihi, fotoğrafı kendiniz yazın".
+Müziksiz (parçayı Muzaffer seçer; sentez müzik yok).
+Not: videodaki isim "Ayşe" (tools/promo_tr/kullanilan_isimler.json), canlı TR demoda "Ada".
+PAYLAŞIM DURDURULMUŞ, BEKLİYOR: Muzaffer'in 05.12 kuralı — 10.12 sonrasına paylaşım planlanmaz; 10.12'ye kadar yer varsa akşam görevi karar verir, klasör tarihi yalnız sıra içindir. 109 Dondurma Arabası 06.12'de yayına girdi (son 21 günde paylaşılmadı).

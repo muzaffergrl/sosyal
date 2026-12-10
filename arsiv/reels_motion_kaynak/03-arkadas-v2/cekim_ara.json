@@ -1,0 +1,12 @@
+[
+ {"ad":"s1","kaynak":"ltx/m1_arkadan.mp4","t0":0.00,"t1":2.30,"ekran":["t4_guest",-1.8],"k0":0.0,"hiz":0.50,"k1":1.12,"z":[1.0,1.04],"odak":[0.5,0.5],"sallanti":0.3},
+ {"ad":"s2","kaynak":"ltx/m5_veriyor.mp4","t0":2.30,"t1":5.90,"ekran":["t4_guest",0.5],"k0":0.0,"hiz":0.59,"k1":2.12,"z":[1.0,1.04],"odak":[0.5,0.5],"sallanti":0.3},
+ {"ad":"s3","kaynak":"kare/m3_kaydirma.png","t0":5.90,"t1":10.40,"ekran":["t4_guest",4.1],"z":[1.02,1.14],"odak":[0.5,0.5]},
+ {"ad":"s4","kaynak":"kare/m4_onden.png","t0":10.40,"t1":12.92,"ekran":null,"z":[1.06,1.12],"odak":[0.55,0.55]},
+ {"ad":"s5","kaynak":"kare/m2_uzatma.png","t0":12.92,"t1":16.00,"ekran":["t1_names",0.3],"z":[1.02,1.12],"odak":[0.5,0.48]},
+ {"ad":"s6","kaynak":"kare/m3_kaydirma.png","t0":16.00,"t1":19.50,"ekran":["t1_names",3.4],"z":[1.10,1.18],"odak":[0.5,0.47]},
+ {"ad":"s7","kaynak":"ltx/m1_arkadan.mp4","t0":19.50,"t1":21.72,"ekran":null,"k0":3.6,"hiz":0.4,"k1":4.5,"z":[1.0,1.04],"odak":[0.5,0.5],"sallanti":0.3},
+ {"ad":"s8","kaynak":"kare/m3_kaydirma.png","t0":21.72,"t1":27.62,"ekran":["t7_pages",14.4],"z":[1.0,1.10],"odak":[0.5,0.48]},
+ {"ad":"s9","kaynak":"kare/m4_onden.png","t0":27.62,"t1":29.82,"ekran":null,"z":[1.12,1.18],"odak":[0.6,0.55]},
+ {"ad":"s10","kaynak":"kare/m5_veriyor.png","t0":29.82,"t1":33.60,"ekran":["t4_guest",-0.3],"z":[1.0,1.12],"odak":[0.5,0.45]}
+]

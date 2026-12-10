@@ -1,0 +1,57 @@
+[
+ {
+  "beat": 1.026,
+  "t": 1.4238,
+  "label": "tap the seal"
+ },
+ {
+  "beat": 2,
+  "t": 2.2065,
+  "label": "seal falls"
+ },
+ {
+  "beat": 3,
+  "t": 3.0101,
+  "label": "flap opens / \"açılır.\""
+ },
+ {
+  "beat": 5.035,
+  "t": 4.6455,
+  "label": "home"
+ },
+ {
+  "beat": 7.975,
+  "t": 7.0081,
+  "label": "story page"
+ },
+ {
+  "beat": 8.667,
+  "t": 7.5642,
+  "label": "schedule page"
+ },
+ {
+  "beat": 9.333,
+  "t": 8.0994,
+  "label": "rsvp page"
+ },
+ {
+  "beat": 10,
+  "t": 8.6355,
+  "label": "editor"
+ },
+ {
+  "beat": 11.4,
+  "t": 9.7605,
+  "label": "tap Yayınla"
+ },
+ {
+  "beat": 12,
+  "t": 10.2427,
+  "label": "plum: Kendi isimlerinizle deneyin"
+ },
+ {
+  "beat": 14,
+  "t": 11.8499,
+  "label": "signature"
+ }
+]
